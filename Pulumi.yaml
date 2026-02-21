@@ -1,0 +1,10 @@
+name: hello-fargate
+description: configuring ecs tasks and paramenters for hello-fargate
+runtime:
+  name: nodejs
+  options:
+    packagemanager: npm
+config:
+  pulumi:tags:
+    value:
+      pulumi:template: aws-typescript

@@ -1,0 +1,4 @@
+config:
+  aws:region: ap-southeast-2
+  hello-fargate:image: 939553826822.dkr.ecr.ap-southeast-2.amazonaws.com/awsfundamentals:v1
+  aws:profile: AdministratorAccess-939553826822

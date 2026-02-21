@@ -1,0 +1,39 @@
+# =========================
+# Logs
+# =========================
+*.log
+logs/
+tmp/
+
+# =========================
+# Pulumi local state (safe to ignore)
+# =========================
+.pulumi/
+*.pulumi
+Pulumi.*.yaml.bak
+Pulumi.*.yaml.tmp
+
+# =========================
+# Python virtual environments (generated)
+# =========================
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# =========================
+# Node build artifacts (if applicable)
+# =========================
+node_modules/
+dist/
+build/
+
+# =========================
+# OS / Editor noise
+# =========================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea//bin/
+/node_modules/
